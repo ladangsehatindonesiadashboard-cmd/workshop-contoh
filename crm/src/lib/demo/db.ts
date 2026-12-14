@@ -8,8 +8,9 @@ import type { DemoDB, DemoUser } from "@/lib/demo/types";
 import type { Role, SessionUser } from "@/lib/types";
 
 export function demoDbPath() {
+  if (process.env.VERCEL) return "/tmp/ladang-sehat-demo.json";
   const name = process.env.DEMO_DB_PATH ? path.basename(process.env.DEMO_DB_PATH) : "demo-db.json";
-  return path.join(/* turbopackIgnore: true */ process.cwd(), "data", name);
+  return path.join(process.cwd(), "data", name);
 }
 
 let queue: Promise<unknown> = Promise.resolve();
