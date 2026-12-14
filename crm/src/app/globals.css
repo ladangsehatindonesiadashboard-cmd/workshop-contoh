@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f3f0e8;
+  --foreground: #1c241c;
+  --card: #fffcf7;
+  --muted: #5e675c;
+  --line: #e3dacb;
+  --forest: #1b3a2f;
+  --leaf: #2f6f4e;
+  --sage: #dce8d6;
+  --turmeric: #c45c22;
+  --gold: #e7c56a;
+  --danger: #9f2d2d;
+  --warning: #8a5a12;
+  --info: #1d4e89;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-forest: var(--forest);
+  --color-leaf: var(--leaf);
+  --color-sage: var(--sage);
+  --color-turmeric: var(--turmeric);
+  --color-gold: var(--gold);
+  --color-danger: var(--danger);
+  --color-warning: var(--warning);
+  --color-info: var(--info);
+  --font-sans: var(--font-jakarta);
+}
+
+body { background: var(--background); color: var(--foreground); font-family: var(--font-jakarta), sans-serif; }
+dialog { margin: auto; color: var(--foreground); }
+dialog::backdrop { background: rgb(27 58 47 / 0.46); }
+:focus-visible { outline: 2px solid var(--leaf); outline-offset: 2px; }
